@@ -1,6 +1,6 @@
 .github/workflows/stale.yml
 OMC5 Services Center Inc. & Professionalism
-1. Company Profile & Core Services
+
 Company Overview & Mission
 OMC5 Services Center Inc. offers a comprehensive range of specialized services to meet the unique needs of individuals and businesses. Our primary services include expert e-file income tax preparation and filing of personal and corporate tax returns, health and life insurance options, immigration documentation assistance, and official document notarization. We prioritize compliance while proactively identifying and maximizing potential deductions to benefit our clients.
 At OMC5 Services Center Inc., our mission is to provide exceptional service while fully understanding and addressing our clients' unique requirements with professionalism and diligence. We aspire to be a reliable partner in all financial and legal matters, fostering enduring relationships built on trust and dependability.
@@ -23,12 +23,10 @@ The answer is yes. In the United States, individuals can apply for asylum even a
 3. Exceptions for Specific Categories: Certain protected classes, such as unaccompanied minors, individuals maintaining valid lawful nonimmigrant status, or persons previously granted temporary relief.
 Review detailed regulatory guidance via the Asylum 10-Year Case Law Document.
 Notary Public Services
-OMC5 Services Center Inc. is genuinely passionate about providing notary public services that celebrate and honor multicultural professionalism. Our highly skilled team of notaries excels at handling documents in multiple languages and navigating diverse cultural contexts, ensuring every legal and official requirement is met with unparalleled accuracy and care. We authenticate and certify essential legal documents, providing our clients with reassurance and confidence in their legal transactions. Choose OMC5 Services Center for seamless, trusted notarization.
+OMC5 Services Center Inc. is genuinely passionate about providing notary public services that celebrate and honor multicultural professionalism. Our highly skilled team of notaries handles documents in multiple languages and navigates diverse cultural contexts, ensuring every legal and official requirement is met with unparalleled accuracy and care. We authenticate and certify essential legal documents, giving our clients confidence in their legal transactions. Choose OMC5 Services Center for seamless, trusted notarization.
 Holistic Service Summary
 OMC5 Services Center, Inc. is highly regarded for providing a comprehensive range of professional services tailored to meet its clients' varied needs. Their holistic methodology ensures each service meets clients' specific objectives and requirements, providing a seamless, integrated experience across tax preparation, insurance advisory, immigration assistance, and notarization.
-2. Client Communications & Active Portals
-Quick-Reference Client & Business Portals
-OMC5 Official Portal: products & resources
+
 Quote: Get a free insurance quote
 Intake: Medicare
 Dental & Vision Advantage: dental and vision coverage
